@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6i0436/v1
+canonical_location: https://kanripo.org/bkk/KR6i0436/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說自愛經
+  identifiers:
+    alt_id:
+    - T17n0742
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0742.xml
+    old_id: T17n0742
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 宮
+  label: 宮
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0436_000.yaml, hash: 'sha256:613bcf2017b35b772d3fb1f15680845d05bc008238c184f14838374f6f0cb5bd'}
+  - {seq: 1, filename: KR6i0436_001.yaml, hash: 'sha256:471540efce5ff847fd1ef4a848092c6380b9aab8793cb96d6723a26552931256'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0436_001.markers.yaml, hash: 'sha256:297b59c506c0660a66e9702c3da237bf6867b4cbd8b36cfc0860525008bc427d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0436_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1902
+  label: 佛說自愛經
+  type: juan
+  level: 1
+hash: sha256:280c66de2beb5c16eb2556cedfc455c57c6ca07141f9d3e6f9b1e2f380606e89
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0436/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說自愛經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0742.xml
+    old_id: T17n0742
+hash: sha256:613bcf2017b35b772d3fb1f15680845d05bc008238c184f14838374f6f0cb5bd
