@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0436_000.yaml, hash: 'sha256:613bcf2017b35b772d3fb1f15680845d05bc008238c184f14838374f6f0cb5bd'}
-  - {seq: 1, filename: KR6i0436_001.yaml, hash: 'sha256:471540efce5ff847fd1ef4a848092c6380b9aab8793cb96d6723a26552931256'}
+  - {seq: 1, filename: KR6i0436_001.yaml, hash: 'sha256:b76cc0057af294c992a734fff5f67f2838d74da5bf08937bc97e258b1fa644a9'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0436_001.markers.yaml, hash: 'sha256:297b59c506c0660a66e9702c3da237bf6867b4cbd8b36cfc0860525008bc427d'}
+  - {seq: 0, role: markers, filename: assets/KR6i0436_000.markers.yaml, hash: 'sha256:877dd8c7b1f0d9ab38f248c16658fb51f998e26d0208e5f330dd48076029a631'}
+  - {seq: 1, role: markers, filename: assets/KR6i0436_001.markers.yaml, hash: 'sha256:8962a982b4508433396ce5480fbe922b344caacd06d929a151f5108a497fd69c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說自愛經
   type: juan
   level: 1
-hash: sha256:280c66de2beb5c16eb2556cedfc455c57c6ca07141f9d3e6f9b1e2f380606e89
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:754c5a6a065ba4369b8238d2326eb02407d62417f8bd2c2c3adbb04488941f9f
